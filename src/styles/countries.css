@@ -1,0 +1,65 @@
+.countries-page {
+  max-width: 240px;
+  margin: 2px 0;
+  border: 1px solid #ccc;
+  border-radius: 0 5px 5px 0;
+
+  h1 {
+    font-size: 2rem;
+    margin: 15px;
+    text-align: center;
+    color: #413d3d;
+  }
+
+  .search-bar {
+    padding: 10px 15px;
+    margin-bottom: 10px;
+
+    .search-input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.3s;
+
+      &:focus {
+        border-color: #667eea;
+      }
+
+      &::placeholder {
+        color: #999;
+      }
+    }
+  }
+
+  ul {
+    padding: 0;
+    /* max-height: calc(100vh - 250px); */
+    overflow-y: auto;
+
+    li {
+      padding: 10px;
+      border-bottom: 1px solid #ddd;
+      list-style: none;
+      cursor: pointer;
+
+      img {
+        width: 1rem;
+        margin-right: 10px;
+      }
+
+      &:hover {
+        background-color: #f0f0f0;
+      }
+    }
+  }
+
+  .selected-country {
+    margin-top: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    background-color: #f9f9f9;
+  }
+}

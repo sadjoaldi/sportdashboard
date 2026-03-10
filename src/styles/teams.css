@@ -1,0 +1,10 @@
+.teams-column {
+  max-width: 250px;
+  padding: 20px;
+  border-right: 1px solid #e0e0e0;
+  overflow-y: auto;
+
+  h2 {
+    margin-top: 0;
+  }
+}
